@@ -5,7 +5,7 @@
 ### Master  
 
 Masterbranch, if you want to commit fork this branch.
-To run the branch locally you need the heroku cli and a .env file with these values:  
+To run the branch locally you need to install the heroku cli and create a .env file in app/ with these values:  
 
 `MONGOURL=<your mongodb testserver>`  
 
@@ -13,6 +13,7 @@ To run the branch locally you need the heroku cli and a .env file with these val
 
 `HOSTURL="<your domain>`  
 
+Then: `heroku local`
 ### Heroku_Deploy
 
 This Branch only contains the compiled version of the webapp, ready for Heroku to deploy.

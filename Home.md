@@ -7,9 +7,11 @@
 Masterbranch, if you want to commit fork this branch.
 To run the branch locally you need the heroku cli and a .env file with these values:  
 
-`MONGOURL=<your mongodb testserver>`
-`API_KEY=<your steamapikey>`
-`HOSTURL="<your domain>`
+`MONGOURL=<your mongodb testserver>`  
+
+`API_KEY=<your steamapikey>`  
+
+`HOSTURL="<your domain>`  
 
 ### Heroku_Deploy
 

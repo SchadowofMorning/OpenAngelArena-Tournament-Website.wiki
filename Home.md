@@ -1,11 +1,12 @@
-# Welcome to the OpenAngelArena-Tournament-Website wiki!
+# Welcome to the OpenAngelArena-Tournament-Website wiki!  
 
-## Branches
+## Branches  
 
-### Master
+### Master  
 
 Masterbranch, if you want to commit fork this branch.
-To run the branch locally you need the heroku cli and a .env file with these values:
+To run the branch locally you need the heroku cli and a .env file with these values:  
+
 `MONGOURL=<your mongodb testserver>`
 `API_KEY=<your steamapikey>`
 `HOSTURL="<your domain>`
